@@ -1,4 +1,5 @@
 // temporary database
+// export means: 
 export const legoSets = [
   {
     id: 1,
@@ -31,5 +32,15 @@ export const legoSets = [
     pieces: 94,
     price: 49,
     emoji: "🚓"
+  },
+
+  {
+    id: 5,
+    name: "City Firetruck",
+    category: "City",
+    pieces: 94,
+    price: 49,
+    emoji: "🚒"
   }
+
 ];
